@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",
+    "jsx": "react-jsx"
+  },
+  "exclude": ["client", "node_modules", "vite.config.ts", "eslint.config.js"]
+}
